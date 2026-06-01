@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flooring.homedecostore.net/sitemap.xml
